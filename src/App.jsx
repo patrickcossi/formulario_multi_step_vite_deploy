@@ -7,7 +7,7 @@ import ReviewForm from './components/ReviewForm'
 import Thanks from './components/Tanks'
 import Steps from './components/Steps';
 // hooks
-import { useForm } from './hooks/UseForm';
+import { useForm } from './hooks/useForm';
 import { useState } from 'react';
 
 
